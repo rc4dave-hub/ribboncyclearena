@@ -1,0 +1,13 @@
+node_modules/
+.project_id
+.github_repo
+.env
+.env.*
+artifacts/
+linux-shell/dist/
+.vercel/
+.grok/
+*.keystore
+*.apk
+*.AppImage
+*.exe

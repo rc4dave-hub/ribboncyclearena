@@ -1,0 +1,43 @@
+{
+  "name": "ribbon",
+  "version": "1.9.0",
+  "private": true,
+  "description": "Ribbon light-cycle game",
+  "author": "Ribbon",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --linux AppImage"
+  },
+  "devDependencies": {
+    "electron": "33.4.11",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "app.ribbon.game",
+    "productName": "Ribbon",
+    "asar": true,
+    "npmRebuild": false,
+    "files": [
+      "main.js",
+      "preload.js",
+      "lan.js",
+      "www/**/*",
+      "build/icon.png"
+    ],
+    "linux": {
+      "target": [{ "target": "AppImage", "arch": ["x64"] }],
+      "category": "Game",
+      "icon": "build/icon.png",
+      "executableName": "ribbon",
+      "synopsis": "Top-down light cycles for up to six riders",
+      "artifactName": "Ribbon-${version}-x86_64.${ext}"
+    },
+    "win": {
+      "target": [{ "target": "portable", "arch": ["x64"] }],
+      "icon": "build/icon.png",
+      "signAndEditExecutable": false,
+      "artifactName": "Ribbon-${version}-win-x64.${ext}"
+    }
+  }
+}

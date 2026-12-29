@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Ribbon",
+      "hasCanvas": false,
+      "bodyTextLen": 434,
+      "bodyTextHash": "1f1a17b7454991f6b0acd8ee845765807809f12a1bed07142cc73c5bbf10f9ea",
+      "bodyTextPrefix": "SIX-RIDER LIGHT CYCLES Ribbon Top-down. Always moving. Tap left ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Ribbon",
+      "hasCanvas": false,
+      "bodyTextLen": 434,
+      "bodyTextHash": "1f1a17b7454991f6b0acd8ee845765807809f12a1bed07142cc73c5bbf10f9ea",
+      "bodyTextPrefix": "SIX-RIDER LIGHT CYCLES Ribbon Top-down. Always moving. Tap left ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

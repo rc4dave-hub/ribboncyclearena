@@ -1,0 +1,8 @@
+{
+  "appId": "app.ribbon.game",
+  "appName": "Ribbon",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

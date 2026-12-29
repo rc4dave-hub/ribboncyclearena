@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #07090e;
+  --color-surface: #10151d;
+  --color-surface-2: #18202b;
+  --color-fg: #e8f4ff;
+  --color-muted: #8ea0b5;
+  --color-primary: #2ee6ff;
+  --color-primary-ink: #04252b;
+  --color-border: #2a3646;
+  --color-p0: #2ee6ff;
+  --color-p1: #ff3d8a;
+  --color-p2: #ffc43d;
+  --color-p3: #b6ff3c;
+  --color-p4: #c084fc;
+  --color-p5: #ff6a2c;
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Oxanium", "Outfit", ui-sans-serif, sans-serif;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html,
+  body {
+    height: 100%;
+    background: var(--color-bg);
+    color: var(--color-fg);
+  }
+
+  body {
+    margin: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button:focus-visible,
+  [role="button"]:focus-visible,
+  input:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+
+  input {
+    font: inherit;
+    color: inherit;
+  }
+}
+
+@utility pt-safe {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+}
+
+@utility pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise {
+    animation: none !important;
+  }
+}
+
+/* Packaged Linux and Windows builds only. Phones keep the turn buttons. */
+html.ribbon-desktop .ribbon-turns,
+html.ribbon-desktop .ribbon-tap {
+  display: none !important;
+}
+
+html.ribbon-desktop .ribbon-keys {
+  display: inline !important;
+}
